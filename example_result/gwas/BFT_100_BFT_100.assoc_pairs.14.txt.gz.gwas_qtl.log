@@ -1,0 +1,7 @@
+Program start at: 2025-11-18T00:57:08.003
+OmiGA: v1.1.4
+Command Line Input:
+--mode gwas --genotype /work/home/scau_zhangz_slu/GWAS/gwas_data/genotype/OmiGA_Training_gwas_PUBl_DD_50K_V1_BFT --phenotype /work/home/scau_zhangz_slu/GWAS/gwas_data/expression/OmiGA_Training_gwas_PUBl_DD_BFT_100_data.txt --covariates /work/home/scau_zhangz_slu/GWAS/gwas_data/covariates/OmiGA_Training_gwas_PUBl_DD_BFT_100_covar.txt --prefix BFT_100_BFT_100.assoc_pairs.14.txt.gz --output-dir /work/home/scau_zhangz_slu/GWAS/gwas_data --thread 20 --lambda-phenos 1
+
+Hostname: b03r2n11, Julia.threads: 8, MKL.threads: 20
+
